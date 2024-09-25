@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Halant:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: "Halant", serif; /* Apply Halant to the entire body */
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* src/index.css or src/styles.css */
+
