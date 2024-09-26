@@ -46,7 +46,7 @@ export default function GoverningBody() {
    
     
     
-    { role: "Deputy Head of Team Media and Project Management", name: "Mustakim Faisal Shihab",department:"Department of Law", university:"University of Choice" , image: ten }
+    { role: "Deputy Head of Team Media and Project Management", name: "Mustakim Faisal Shihab",department:"Department of Law", university:"University of  Chittagong" , image: ten }
   ]
 
   const currentBoard = [
@@ -59,7 +59,7 @@ export default function GoverningBody() {
     { role: "Head of Team Legal Education", name: "A M Yeaser",department: "Department of Law", university:"University of Chittagong",image: seven1 },
     { role: "Deputy Head of Team Legal Education", name: "Mustafa Kareem Chowdhury",department: "Department of Law", university:"University of Chittagong", image: eight1 },
     { role: "Head of Team Media and Project Management", name: "Sumaiya Sraboni",department:"Department of HRM"  ,university:"University of Chittagong" ,image: nine1 },
-    { role: "Deputy Head of Team Media and Project Management", name: "Mustakim Faisal Shihab",department: "Department of Law",  university:"University of Choice" ,image: ten1 }
+    { role: "Deputy Head of Team Media and Project Management", name: "Mustakim Faisal Shihab",department: "Department of Law",  university:"University of  Chittagong" ,image: ten1 }
   ]
 
   const containerVariants = {
