@@ -8,7 +8,7 @@ import { Link } from 'react-router-dom';
 export default function Blogs() {
   const [blogs, setBlogs] = useState([]);
   const [loading, setLoading] = useState(true);
-  const DESCRIPTION_LIMIT = 100; // Limit for the truncated description
+  const DESCRIPTION_LIMIT = 200; // Limit for the truncated description
 
   useEffect(() => {
     const fetchBlogs = async () => {
