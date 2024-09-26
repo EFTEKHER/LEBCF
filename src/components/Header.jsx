@@ -102,7 +102,7 @@ export default function Header() {
                 </li>
                 <li>
                   <Link to="/partner" className="block px-4 py-2 hover:text-[#DDD0C8]">
-                    Partner
+                    Partners
                   </Link>
                 </li>
                 <li>
@@ -110,6 +110,11 @@ export default function Header() {
                   Gallery
                 </Link>
               </li>
+              <li>
+              <Link to="/blogs" className="block px-4 py-2 hover:text-[#DDD0C8]">
+                Blogs
+              </Link>
+            </li>
               </ul>
             </li>
 
@@ -126,7 +131,7 @@ export default function Header() {
                 </li>
                 <li>
                   <Link to="/cofounder" className="block px-4 py-2 hover:text-[#DDD0C8]">
-                    Founders
+                    Co-Founders
                   </Link>
                 </li>
                 <li>
@@ -250,6 +255,11 @@ export default function Header() {
                           Gallery
                         </Link>
                       </li>
+                      <li>
+                        <Link to="/blogs" onClick={closeMenu} className="block px-4 py-2 hover:text-[#DDD0C8]">
+                          Blogs
+                        </Link>
+                      </li>
                     </ul>
                   )}
                 </li>
@@ -268,7 +278,7 @@ export default function Header() {
                       </li>
                       <li>
                         <Link to="/cofounder" onClick={closeMenu} className="block px-4 py-2 hover:text-[#DDD0C8]">
-                          Founders
+                          Co-Founders
                         </Link>
                       </li>
                       <li>

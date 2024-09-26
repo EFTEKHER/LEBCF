@@ -6,23 +6,23 @@ import rakib from "../assets/founder/rakib.jpg"
 import khairul from "../assets/founder/kairul.jpg"
 const coFounders = [
     {
-      name: "Rabby Tawhid",
-      quote: "With this new role comes new responsibilities. We are optimistic about achieving our goals and elevating LEB to the desired position.",
+      name: "Fazle Rabby Tawhid",
+      quote: "Legal Empowerment Bangladesh was founded on the belief that awareness of legal rights and responsibilities can dismantle many of the barriers to justice. By empowering individuals with knowledge, we can ease the burden on our legal system and build a stronger, more resilient society. Our mission is to provide legal education, support, and advocacy to those who need it most, ensuring that everyone has the tools to access justice and protect their rights. We envision a future where the law is a tool for empowerment, not a barrier to justice.",
       photoURL: rabby // remove curly braces around rabby
     },
     {
       name: "Md Rakibul Hoque",
-      quote: "I envision a society where legal knowledge empowers every individual.",
+      quote: "When I started studying law, I realized how unaware I was about my rights and access to legal resources. This sparked the idea for Legal Empowerment Bangladesh. Together with my co-founders, we envisioned an inclusive society where everyone, regardless of background or economic status, has access to legal knowledge, support, and justice. Our goal is to empower the vulnerable through education, advocacy, and legal aid, ensuring that justice is a right for all, not a privilege. We wanted to build a bridge between the law and the people so a nation establish where equality and human dignity thrive.",
       photoURL: rakib // remove curly braces around rakib
     },
     {
       name: "Bayejid Hossain",
-      quote: "I'll be turning those into reality.",
+      quote: "Driven by a passion for law and human rights, I co-founded Legal Empowerment Bangladesh- LEB to address the disconnect between the general public, marginalized communities, and the justice system. LEB aims to create a more accessible and transparent legal environment by providing legal education and spreading legal literacy. We focus on empowering individuals to understand their rights, seek legal remedies, and stand for themselves, ensuring that even the most vulnerable can actively participate in shaping their own justice and future.",
       photoURL: bayejid // remove curly braces around bayejid
     },
     {
       name: "Md. Khairul Islam",
-      quote: "Enhance internal systems and foster an innovative culture.",
+      quote: "My commitment to law and human rights made it impossible to ignore the gap between the legal system and the people it was meant to serve. I saw how marginalized communities in Bangladesh were left vulnerable, unaware of their rights, or too intimidated to seek justice. This inspired me to co-found Legal Empowerment Bangladesh - LEB to empower individuals through legal education, support, and pro bono services. LEB was created to bridge the gap between people and their rights, giving the most vulnerable the tools and confidence to challenge injustice.",
       photoURL: khairul // remove curly braces around khairul
     }
   ];
@@ -60,7 +60,7 @@ export default function CoFounders() {
           transition={{ duration: 0.5 }}
           className="text-4xl font-extrabold text-center text-[#323232] mb-12"
         >
-          Our Visionary Founders
+          Our Visionary co-Founders
         </motion.h1>
 
         <motion.div

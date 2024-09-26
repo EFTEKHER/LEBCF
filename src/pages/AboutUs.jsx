@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaBalanceScale, FaUsers, FaHandshake } from 'react-icons/fa';
+import { FaBalanceScale, FaUsers, FaHandshake, FaLightbulb, FaBookOpen, FaGavel } from 'react-icons/fa';
 
 export default function AboutUs() {
   return (
@@ -26,40 +26,53 @@ export default function AboutUs() {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <h2 className="text-3xl font-semibold mb-4 text-center">Our Objectives</h2>
+
+        <div className="grid md:grid-cols-3 gap-8 mb-12 text-center">
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="bg-white shadow-lg rounded-lg p-6 text-center"
+            className="bg-white shadow-lg rounded-lg p-6"
           >
-            <FaBalanceScale className="text-5xl text-[#323232] mb-4 mx-auto" />
-            <h2 className="text-2xl font-semibold mb-2">Legal Research</h2>
-            <p className="text-[#323232]">Conducting in-depth research on legal issues affecting our communities.</p>
+            <FaLightbulb className="text-5xl text-[#323232] mb-4 mx-auto" />
+            <h3 className="text-2xl font-semibold mb-2">Create Legal Awareness</h3>
+            <p className="text-[#323232]">Raising awareness about legal rights and responsibilities.</p>
           </motion.div>
 
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.6 }}
-            className="bg-white shadow-lg rounded-lg p-6 text-center"
+            className="bg-white shadow-lg rounded-lg p-6"
           >
-            <FaUsers className="text-5xl text-[#323232] mb-4 mx-auto" />
-            <h2 className="text-2xl font-semibold mb-2">Legal Education</h2>
-            <p className="text-gray-700">Providing educational programs to raise legal awareness among citizens.</p>
+            <FaGavel className="text-5xl text-[#323232] mb-4 mx-auto" />
+            <h3 className="text-2xl font-semibold mb-2">Access Legal Services</h3>
+            <p className="text-[#323232]">Facilitating access to legal resources and support.</p>
           </motion.div>
 
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.8 }}
-            className="bg-white shadow-lg rounded-lg p-6 text-center"
+            className="bg-white shadow-lg rounded-lg p-6"
           >
-            <FaHandshake className="text-5xl text-[#323232] mb-4 mx-auto" />
-            <h2 className="text-2xl font-semibold mb-2">Community Empowerment</h2>
-            <p className="text-gray-700">Empowering communities through legal knowledge and resources.</p>
+            <FaBookOpen className="text-5xl text-[#323232] mb-4 mx-auto" />
+            <h3 className="text-2xl font-semibold mb-2">Understand Legal Rights</h3>
+            <p className="text-[#323232]">Educating individuals about their legal rights and duties.</p>
           </motion.div>
         </div>
+
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="text-center"
+        >
+          <p className="mt-4 text-xl text-[#323232]">
+            Join us in our mission to create a more just and equitable society.
+          </p>
+        </motion.div>
       </div>
     </div>
   );

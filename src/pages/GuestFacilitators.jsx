@@ -1,39 +1,70 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import kamal from "../assets/gf/kamal.png";
-import panna from "../assets/gf/panna.webp";
-import sara from  "../assets/gf/sara.jpg";
-import mizan from "../assets/gf/mizan.jpg"
-const facilitators = [
+import one from "../assets/gf/1.png";
+import two from "../assets/gf/2.png";
+
+import three from "../assets/gf/3.png";
+import four from "../assets/gf/4.png";
+import five from "../assets/gf/5.png";
+import six from "../assets/gf/6.png";
+import seven from "../assets/gf/7.png";
+import eight from "../assets/gf/8.png";
+import { SiXbox } from 'react-icons/si';
+
+const staticFacilitators = [
   {
-    name: "Dr. Kamal Hossain",
-    role: "Senior Advocate, Supreme Court of Bangladesh",
-    expertise: "Constitutional Law",
-    image: kamal
+    name: "M. Foyez Ullah",
+    role: "Directorate of National Consumer Rights Protection",
+    expertise: "Consumer Rights",
+    image: one
   },
   {
-    name: "Barrister Sara Hossain",
-    role: "Executive Director, Bangladesh Legal Aid and Services Trust (BLAST)",
-    expertise: "Human Rights Law",
-    image: sara
+    name: "S M Nazer Hossain",
+    role: "Vice President, Consumers Association of Bangladesh (CAB)",
+    expertise: "Consumer Protection",
+    image: two
   },
   {
-    name: "Professor Dr. Mizanur Rahman",
-    role: "Former Chairman, National Human Rights Commission",
-    expertise: "Human Rights and International Law",
-    image: mizan
+    name: "Debdulal Bhoumik",
+    role: "General Secretary, Chattogram Press Club",
+    expertise: "Media & Press Freedom",
+    image: three
   },
   {
-    name: "Advocate Z I Khan Panna",
-    role: "Member, Bangladesh Bar Council",
+    name: "Adv. Ummay Habiba",
+    role: "Advisor, Legal Empowerment Bangladesh (LEB)",
+    expertise: "Legal Empowerment",
+    image: four
+  },
+  {
+    name: "Adv. Sanjay Biswas",
+    role: "Assistant Professor, Premier University",
     expertise: "Criminal Law",
-    image: panna
+    image: five
+  },
+  {
+    name: "Prof. Md Mozahedul Islam",
+    role: "Principal, Chittagong College",
+    expertise: "Education & Law",
+    image: six
+  },
+  {
+    name: "Adv. Mohammed Hossan",
+    role: "Supreme Court of Bangladesh, Additional Government Pleader, Chattogram Judges Court",
+    expertise: "Litigation & Human Rights",
+    image: seven
+  },
+  {
+    name: "Principal Dr. M Sanaullah",
+    role: "Principal, Mern Sun School & College",
+    expertise: "Education & Leadership",
+    image: eight
   }
 ];
 
 export default function GuestFacilitators() {
   return (
-    <div className="min-h-screen bg-[#DDD0C8] text-[#323232]"> {/* Updated background and text color */}
+    <div className="min-h-screen bg-[#DDD0C8] text-[#323232]">
       <div className="container mx-auto px-4 py-12">
         <motion.h1
           initial={{ opacity: 0, y: -50 }}
@@ -44,8 +75,9 @@ export default function GuestFacilitators() {
           Guest Facilitators
         </motion.h1>
 
+        {/* Facilitators Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {facilitators.map((facilitator, index) => (
+          {staticFacilitators.map((facilitator, index) => (
             <motion.div
               key={facilitator.name}
               initial={{ opacity: 0, y: 50 }}
@@ -58,7 +90,7 @@ export default function GuestFacilitators() {
                 alt={facilitator.name}
                 width={300}
                 height={300}
-                className="w-full h-64 object-fill"
+                className="w-full h-64 object-cover" // Updated image fit for consistency
               />
               <div className="p-4">
                 <h2 className="text-xl font-semibold mb-2">{facilitator.name}</h2>

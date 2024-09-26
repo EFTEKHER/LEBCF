@@ -9,6 +9,7 @@ import PartnersComponent from '../PartnersComponent.jsx';
 import BoardofDirectorComponent from './../BoardofDirectorComponent';
 import ArticlesComponent from '../ArticlesComponent.jsx';
 import NoticeComponent from '../NoticeComponent.jsx';
+import BlogComponent from '../BlogComponent.jsx';
 export default function AdminDashboard() {
   return (
     <div className="container mx-auto px-4 py-12">
@@ -34,6 +35,7 @@ export default function AdminDashboard() {
       <PartnersComponent />
       <NoticeComponent />
       <ArticlesComponent />
+      <BlogComponent />
 
     </div>
   );

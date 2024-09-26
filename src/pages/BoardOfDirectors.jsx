@@ -6,17 +6,18 @@ import { collection, getDocs } from 'firebase/firestore';
 // Static Directors Data
 const staticDirectors = [
   {
-    name: "Rabby Tawhid",
-    role: "Executive Director",
-    department: "Department of Law, University of Chittagong",
-    quote: "With this new role comes new responsibilities. We are optimistic about achieving our goals and elevating LEB to the desired position."
-  },
-  {
     name: "Md Rakibul Hoque",
-    role: "Director of Programmes",
+    role: " Executive Director",
     department: "Department of Law, University of Chittagong",
     quote: "I envision a society where legal knowledge empowers every individual. I am committed to promote legal awareness through impactful programs."
   },
+  {
+    name: "Fazle Rabby Tawhid",
+    role: "Director of Programmes",
+    department: "Department of Law, University of Chittagong",
+    quote: "With this new role comes new responsibilities. We are optimistic about achieving our goals and elevating LEB to the desired position."
+  },
+  
   {
     name: "Bayejid Hossain",
     role: "Director of Human Resources",

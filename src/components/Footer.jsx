@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FaFacebook, FaTwitter, FaLinkedin, FaEnvelope } from 'react-icons/fa';
-import logo from "../assets/logo/logo.jpg"
+import { FaFacebook, FaTwitter, FaLinkedin, FaEnvelope, FaInstagram } from 'react-icons/fa';
+import logo from "../assets/logo/logo.jpg";
+
 export default function Footer() {
   return (
     <footer className="bg-[#373435] text-white">
@@ -11,7 +12,7 @@ export default function Footer() {
             <Link to="/" className="flex items-center mb-4">
               <img
                 src={logo}
-                alt=" Logo"
+                alt="Logo"
                 className="w-12 h-12 mr-2 rounded-3xl"
               />
               <h3 className="text-xl font-semibold">Legal Empowerment Bangladesh</h3>
@@ -38,6 +39,7 @@ export default function Footer() {
               <li><Link to="/gallery" className="hover:text-green-200">Gallery</Link></li>
               <li><Link to="/guest-facilitators" className="hover:text-green-200">Guest Facilitators</Link></li>
               <li><Link to="/expected-attendees" className="hover:text-green-200">Expected Attendees</Link></li>
+              <li><Link to="/blogs" className="hover:text-green-200">Blogs</Link></li> {/* Added Blogs link */}
             </ul>
           </div>
           <div>
@@ -52,7 +54,8 @@ export default function Footer() {
         </div>
         <div className="mt-8 pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center">
           <p className="text-sm mb-4 md:mb-0">
-            &copy; {new Date().getFullYear()} Legal Empowerment Bangladesh. All rights reserved.
+            &copy; {new Date().getFullYear()} Legal Empowerment Bangladesh
+             deveoloped by Efte . All rights reserved.
           </p>
           <div className="flex space-x-4">
             <a
@@ -81,6 +84,9 @@ export default function Footer() {
               aria-label="LinkedIn"
             >
               <FaLinkedin size={24} />
+            </a>
+            <a href="https://www.instagram.com/your_instagram_handle" target="_blank" rel="noopener noreferrer" className="hover:text-green-200" aria-label="Instagram">
+              <FaInstagram size={24} />
             </a>
             <a href="mailto:info@leb.org" className="hover:text-green-200" aria-label="Email">
               <FaEnvelope size={24} />

@@ -1,8 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaFileAlt, FaHandsHelping, FaGavel, FaUsers } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
-import home from "../assets/home.jpg";
+import { FaFileAlt, FaHandsHelping, FaGavel, FaUsers } from 'react-icons/fa';
+import home from "../assets/home.jpg"; // Your existing image for home section
+import logo from "../assets/logo/logo.jpg"; // Replace this with your logo image path
+
 const Home = () => {
   return (
     <motion.div
@@ -21,14 +23,18 @@ const Home = () => {
         Welcome to Legal Empowerment Bangladesh
       </motion.h1>
 
-      {/* Icon */}
+      {/* Logo Image */}
       <motion.div
         initial={{ scale: 0.8 }}
         animate={{ scale: 1 }}
         transition={{ duration: 0.5, delay: 0.4 }}
         className="flex justify-center items-center mb-8"
       >
-        <FaFileAlt className="text-6xl text-[#323232]" />
+        <img 
+          src={logo} // Replace with your logo image path
+          alt="LEB Logo"
+          className="w-40 h-40 object-cover rounded-full shadow-lg" // Adjust the size as needed
+        />
       </motion.div>
 
       {/* Main Description */}
@@ -72,10 +78,11 @@ const Home = () => {
           transition={{ duration: 0.5, delay: 1.2 }}
         >
           <Link
-            to="/about-us"
+            to="https://www.facebook.com/groups/499448572391450"
+            target='_blank'
             className="bg-[#b69986] hover:bg-[#dcc4b6] text-[#323232] font-bold py-2 px-6 rounded transition duration-300 shadow-md"
           >
-            Learn More About Us
+            Join with us on Facebook
           </Link>
         </motion.div>
       </motion.div>
@@ -90,7 +97,7 @@ const Home = () => {
         <img
           src={home} // Replace with actual image URL
           alt="Legal Empowerment Bangladesh"
-          className="w-[80%] h-80 object-fill  rounded-lg shadow-lg"
+          className="w-[80%] h-80 object-fill rounded-lg shadow-lg"
         />
       </motion.div>
 

@@ -25,7 +25,9 @@ import BoardOfDirectors from './pages/BoardOfDirectors.jsx';
 import Notices from './pages/Notice.jsx';
 import Articles from './pages/Articles.jsx';
 import Partners from './pages/Partners.jsx';
+import Blogs from "./pages/Blogs.jsx";
 import NotFound from './pages/NotFound.jsx';
+import BlogDetails from './pages/BlogDetails.jsx';
 function App() {
   return (
     <AuthProvider>
@@ -56,6 +58,10 @@ function App() {
               <Route path="/notice" element={<Notices />} />
               <Route path="/articles" element={<Articles />} />
               <Route path="/partner" element={<Partners />} />
+              <Route path="/blogs" element={<Blogs />} />
+
+              {/* Route for the individual blog details page */}
+              <Route path="/blogs/:blogId" element={<BlogDetails />} />
               {/* Protected routes */}
               <Route
                 path="/user-dashboard"

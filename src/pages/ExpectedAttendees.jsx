@@ -1,12 +1,12 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaUserGraduate, FaBalanceScale, FaUniversity, FaUsers } from 'react-icons/fa';
+import { FaUserGraduate, FaBalanceScale, FaUniversity, FaUsers, FaPeopleArrows, FaBuilding, FaNewspaper, FaMicrophone } from 'react-icons/fa';
 
 const attendeeGroups = [
   {
-    name: "Law Students",
+    name: "Students of All Backgrounds",
     icon: FaUserGraduate,
-    description: "Undergraduate and postgraduate law students from various universities across Bangladesh."
+    description: "Students from diverse fields and educational backgrounds seeking knowledge in legal empowerment."
   },
   {
     name: "Legal Professionals",
@@ -14,14 +14,34 @@ const attendeeGroups = [
     description: "Practicing lawyers, judges, and legal consultants interested in legal empowerment initiatives."
   },
   {
-    name: "Academics",
+    name: "Academicians and Researchers",
     icon: FaUniversity,
     description: "Professors and researchers in the field of law, social sciences, and related disciplines."
   },
   {
-    name: "NGO Representatives",
+    name: "Governmental Organisations",
+    icon: FaBuilding,
+    description: "Officials and representatives from government bodies working in legal and social sectors."
+  },
+  {
+    name: "Non-Governmental Organisations",
     icon: FaUsers,
     description: "Representatives from non-governmental organizations working in the field of legal aid and human rights."
+  },
+  {
+    name: "Community Leaders and Activists",
+    icon: FaPeopleArrows,
+    description: "Local leaders and activists advocating for social justice and legal reform."
+  },
+  {
+    name: "Media and Journalists",
+    icon: FaNewspaper,
+    description: "Media representatives covering legal issues and social justice initiatives."
+  },
+  {
+    name: "Speakers and Facilitators",
+    icon: FaMicrophone,
+    description: "Experts and speakers sharing insights and knowledge on legal empowerment topics."
   }
 ];
 
