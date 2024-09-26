@@ -41,7 +41,7 @@ export default function GoverningBody() {
     { role: "Head of Team Legal Research", name: "Itminan Monir Basilis",department: "Department of Law", university:"University of Chittagong" , image: five },
     { role: "Deputy Head of Team Legal Research", name: "Jannatul Mawa Mithila", department:"Department of Crimininology and Police Science",  university:"University of Chittagong" ,image: six },
     { role: "Head of Team Legal Education", name: "A M Yeaser",department: "Department of Law", university:"University of Chittagong" , image: seven },
-    { role: "Deputy Head of Team Legal Education", name: "Mustafa Karim Chowdhury",department: "Department of Law", university:"University of Chittagong" , image: eight },
+    { role: "Deputy Head of Team Legal Education", name: "Mustafa Karim Chowdhury",department: "Department of Law", university:"Chittagong Independent University" , image: eight },
     { role: "Head of Team Media and Project Management", name: "Sumaiya Sraboni",department:"Department of HRM"  ,university:"University of Chittagong" , image: nine },
    
     
@@ -57,7 +57,7 @@ export default function GoverningBody() {
     { role: "Head of Team Legal Research", name: "Ishtiak Ahmad Aarian",department:"Department of Law",  university:"Southern University" ,image: five1 },
     { role: "Deputy Head of Team Legal Research", name: "Jannatul Mawa Mithila",department:"Department of Crimininology and Police Science",  university:"University of Chittagong" ,image: six1 },
     { role: "Head of Team Legal Education", name: "A M Yeaser",department: "Department of Law", university:"University of Chittagong",image: seven1 },
-    { role: "Deputy Head of Team Legal Education", name: "Mustafa Kareem Chowdhury",department: "Department of Law", university:"University of Chittagong", image: eight1 },
+    { role: "Deputy Head of Team Legal Education", name: "Mustafa Kareem Chowdhury",department: "Department of Law", university:"Chittagong Independent University", image: eight1 },
     { role: "Head of Team Media and Project Management", name: "Sumaiya Sraboni",department:"Department of HRM"  ,university:"University of Chittagong" ,image: nine1 },
     { role: "Deputy Head of Team Media and Project Management", name: "Mustakim Faisal Shihab",department: "Department of Law",  university:"University of  Chittagong" ,image: ten1 }
   ]
