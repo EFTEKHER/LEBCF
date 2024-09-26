@@ -55,7 +55,7 @@ export default function Footer() {
         <div className="mt-8 pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center">
           <p className="text-sm mb-4 md:mb-0">
             &copy; {new Date().getFullYear()} Legal Empowerment Bangladesh
-             deveoloped by Efte . All rights reserved.
+             deveoloped by Efte.All rights reserved.
           </p>
           <div className="flex space-x-4">
             <a
@@ -85,10 +85,10 @@ export default function Footer() {
             >
               <FaLinkedin size={24} />
             </a>
-            <a href="https://www.instagram.com/your_instagram_handle" target="_blank" rel="noopener noreferrer" className="hover:text-green-200" aria-label="Instagram">
+            <a href="https://www.instagram.com/legal_empowerment_bd/" target="_blank" rel="noopener noreferrer" className="hover:text-green-200" aria-label="Instagram">
               <FaInstagram size={24} />
             </a>
-            <a href="mailto:info@leb.org" className="hover:text-green-200" aria-label="Email">
+            <a href="mailto:legalempowerment.bd.org@gmail.com" className="hover:text-green-200" aria-label="Email">
               <FaEnvelope size={24} />
             </a>
           </div>
