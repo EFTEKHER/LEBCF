@@ -97,7 +97,7 @@ const Home = () => {
         <img
           src={home} // Replace with actual image URL
           alt="Legal Empowerment Bangladesh"
-          className="w-[80%] h-80 object-fill rounded-lg shadow-lg"
+          className="lg-[40vw] md:w-[50vw] sm:w-[80vw] h-80 object-fill rounded-lg shadow-lg"
         />
       </motion.div>
 

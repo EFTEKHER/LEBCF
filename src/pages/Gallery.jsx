@@ -83,7 +83,7 @@ export default function Gallery() {
                   <img
                     src={item.imageUrl}
                     alt={item.title}
-                    className="w-full h-80 object-fill"
+                    className="lg-[40vw] lg:m-auto md:m-10  sm:m-5 md:w-[50vw] sm:w-[100vw] object-fill flex justify-center items-center lg:h-80 md:h-60 sm:h-40"
                   />
                   <div className="p-4 text-center">
                     <h2 className="text-2xl font-bold text-[#323232] mb-2">{item.title}</h2>

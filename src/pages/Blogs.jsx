@@ -66,10 +66,10 @@ export default function Blogs() {
                 transition={{ duration: 0.5, delay: index * 0.2 }}
                 className="bg-[#b4a8a1] shadow-lg rounded-lg p-6"
               >
-                <Link to={`/blogs/${blog.id}`} className="text-2xl font-semibold hover:underline">
+                <Link to={`/blogs/${blog.id}`} className="text-2xl text-center font-semibold hover:underline">
                   {blog.title}
                 </Link>
-                <img src={blog.imageUrl} alt={blog.title} className="w-full h-auto mt-4" />
+                <img src={blog.imageUrl} alt={blog.title} className="lg-[40vw] lg:m-auto md:m-10  sm:m-5 md:w-[50vw] sm:w-[100vw] object-fill flex justify-center items-center lg:h-80 md:h-60 sm:h-40" />
 
                 {/* Truncate description and add "See more..." if necessary */}
                 <p className="mt-4">
