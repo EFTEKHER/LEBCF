@@ -78,7 +78,7 @@ export default function Gallery() {
                   initial={{ opacity: 0, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.5 }}
-                  className="relative bg-white shadow-lg rounded-lg overflow-hidden"
+                  className="relative  bg-[#8f8985] shadow-lg rounded-lg overflow-hidden"
                 >
                   <img
                     src={item.imageUrl}

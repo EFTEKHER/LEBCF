@@ -64,7 +64,7 @@ export default function Blogs() {
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.2 }}
-                className="bg-[#b4a8a1] shadow-lg rounded-lg p-6"
+                className="bg-[#8d8079] shadow-lg rounded-lg p-6"
               >
                 <Link to={`/blogs/${blog.id}`} className="text-2xl text-center font-semibold hover:underline">
                   {blog.title}

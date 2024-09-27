@@ -104,7 +104,7 @@ export default function GoverningBody() {
           {(activeTab === 'founding' ? foundingBoard : currentBoard).map((member, index) => (
             <motion.div
               key={index}
-              className="bg-white text-[#323232] rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow duration-300"
+              className="bg-[#ede8e5] text-[#323232] rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow duration-300"
               variants={itemVariants}
               initial="hidden"
               animate="visible"
