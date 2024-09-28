@@ -41,7 +41,7 @@ const BlogDetails = () => {
     <div className="min-h-screen bg-[#DDD0C8] text-[#323232]">
       <div className="container mx-auto px-4 py-12">
         <h1 className="text-4xl font-bold mb-8">{blog.title}</h1>
-        <img src={blog.imageUrl} alt={blog.title} className="w-full h-auto mb-4" />
+        <img src={blog.imageUrl} alt={blog.title} className="md:w-[60vw] sm:w-[80vw] h-auto mb-4" />
         <p>{blog.description}</p>
       </div>
     </div>

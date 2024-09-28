@@ -24,9 +24,9 @@ const Advisor = () => (
           <img
             src={umma}
             alt="Advocate Ummay Habiba"
-            width={600}
+            width={400}
             height={400}
-            className="w-full h-80 object-fill"
+            className="md:w-[50vw]sm:w-[70vw] h-[50vh] object-fill"
           />
           <div className="p-6">
             <h2 className="text-2xl font-semibold mb-2 text-[#323232] hover:text-[#DDD0C8]">Advocate Ummay Habiba</h2>
@@ -49,9 +49,10 @@ const Advisor = () => (
           <img
             src={boumik}
             alt="Debdulal Bhowmik"
-            width={600}
+            width={400}
             height={400}
-            className="w-full h-80 object-fill"
+            className="md:w-[70vw]sm:w-[70vw] h-[50vh] object-fill"
+            
           />
           <div className="p-6">
             <h2 className="text-2xl font-semibold mb-2 text-[#323232] hover:text-[#DDD0C8]">Debdulal Bhowmik</h2>
