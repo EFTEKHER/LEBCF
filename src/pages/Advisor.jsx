@@ -26,7 +26,7 @@ const Advisor = () => (
             alt="Advocate Ummay Habiba"
             width={400}
             height={400}
-            className="md:w-full sm:w-[70vw] h-[50vh] object-fill"
+            className="md:w-full  h-[50vh] object-fill"
           />
           <div className="p-6">
             <h2 className="text-2xl font-semibold mb-2 text-[#323232] hover:text-[#DDD0C8]">Advocate Ummay Habiba</h2>
@@ -51,7 +51,7 @@ const Advisor = () => (
             alt="Debdulal Bhowmik"
             width={400}
             height={400}
-            className="md:w-full sm:w-[70vw] h-[50vh] object-fill"
+            className="w-full  h-[50vh] object-fill"
             
           />
           <div className="p-6">
