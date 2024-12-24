@@ -60,7 +60,7 @@ function App() {
               <Route path="/articles" element={<Articles />} />
               <Route path="/partner" element={<Partners />} />
               <Route path="/blogs" element={<Blogs />} />
-              <Route path="/campus-ambassadors" element={<CampusAmbasador />} />
+              <Route path="/campusambassadors" element={<CampusAmbasador />} />
 
               {/* Route for the individual blog details page */}
               <Route path="/blogs/:blogId" element={<BlogDetails />} />
