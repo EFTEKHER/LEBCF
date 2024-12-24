@@ -100,6 +100,7 @@ export default function Header() {
                     Notice
                   </Link>
                 </li>
+                
                 <li>
                   <Link to="/partner" className="block px-4 py-2 hover:text-[#DDD0C8]">
                     Partners
@@ -147,6 +148,11 @@ export default function Header() {
                 <li>
                   <Link to="/boardofdirector" className="block px-4 py-2 hover:text-[#DDD0C8]">
                     Board of Directors
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/campus-ambassadors" className="block px-4 py-2 hover:text-[#DDD0C8]">
+                    Campus Ambassadors
                   </Link>
                 </li>
                 <li>
@@ -245,6 +251,7 @@ export default function Header() {
                           Notice
                         </Link>
                       </li>
+                      
                       <li>
                         <Link to="/partner" onClick={closeMenu} className="block px-4 py-2 hover:text-[#DDD0C8]">
                           Partner
@@ -296,6 +303,11 @@ export default function Header() {
                           Board of Directors
                         </Link>
                       </li>
+                      <li>
+                  <Link to="/campus-ambassadors" className="block px-4 py-2 hover:text-[#DDD0C8]">
+                    Campus Ambassadors
+                  </Link>
+                </li>
                       <li>
                         <Link to="/teams" onClick={closeMenu} className="block px-4 py-2 hover:text-[#DDD0C8]">
                           Our Team
