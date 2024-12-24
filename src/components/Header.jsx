@@ -84,7 +84,7 @@ export default function Header() {
               <button className="hover:text-[#DDD0C8] py-2">
                 Papers and Others
               </button>
-              <ul className="absolute left-0 bg-[#373435] hidden group-hover:block text-white rounded-md shadow-md space-y-1">
+              <ul className="absolute left-0 bg-[#373435] hidden group-hover:block text-white rounded-md shadow-md space-y-1 z-50">
                 <li>
                   <Link to="/journals" className="block px-4 py-2 hover:text-[#DDD0C8]">
                     Journals
@@ -100,22 +100,21 @@ export default function Header() {
                     Notice
                   </Link>
                 </li>
-                
                 <li>
                   <Link to="/partner" className="block px-4 py-2 hover:text-[#DDD0C8]">
                     Partners
                   </Link>
                 </li>
                 <li>
-                <Link to="/gallery" className="block px-4 py-2 hover:text-[#DDD0C8]">
-                  Gallery
-                </Link>
-              </li>
-              <li>
-              <Link to="/blogs" className="block px-4 py-2 hover:text-[#DDD0C8]">
-                Blogs
-              </Link>
-            </li>
+                  <Link to="/gallery" className="block px-4 py-2 hover:text-[#DDD0C8]">
+                    Gallery
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/blogs" className="block px-4 py-2 hover:text-[#DDD0C8]">
+                    Blogs
+                  </Link>
+                </li>
               </ul>
             </li>
 
@@ -124,7 +123,7 @@ export default function Header() {
               <button className="hover:text-[#DDD0C8] py-2">
                 Members
               </button>
-              <ul className="absolute left-0 bg-[#373435] hidden group-hover:block text-white rounded-md shadow-md space-y-1">
+              <ul className="absolute left-0 bg-[#373435] hidden group-hover:block text-white rounded-md shadow-md space-y-1 z-50">
                 <li>
                   <Link to="/advisor" className="block px-4 py-2 hover:text-[#DDD0C8]">
                     Advisor
@@ -235,7 +234,7 @@ export default function Header() {
                     Papers and Others
                   </button>
                   {papersOpen && (
-                    <ul className="bg-[#5A5859] text-white rounded-md shadow-md mt-2 space-y-1">
+                    <ul className="bg-[#5A5859] text-white rounded-md shadow-md mt-2 space-y-1 z-50">
                       <li>
                         <Link to="/journals" onClick={closeMenu} className="block px-4 py-2 hover:text-[#DDD0C8]">
                           Journals
@@ -251,7 +250,6 @@ export default function Header() {
                           Notice
                         </Link>
                       </li>
-                      
                       <li>
                         <Link to="/partner" onClick={closeMenu} className="block px-4 py-2 hover:text-[#DDD0C8]">
                           Partner
@@ -277,7 +275,7 @@ export default function Header() {
                     Members
                   </button>
                   {membersOpen && (
-                    <ul className="bg-[#5A5859] text-white rounded-md shadow-md mt-2 space-y-1">
+                    <ul className="bg-[#5A5859] text-white rounded-md shadow-md mt-2 space-y-1 z-50">
                       <li>
                         <Link to="/advisor" onClick={closeMenu} className="block px-4 py-2 hover:text-[#DDD0C8]">
                           Advisors
@@ -304,10 +302,10 @@ export default function Header() {
                         </Link>
                       </li>
                       <li>
-                  <Link to="/campus-ambassadors" className="block px-4 py-2 hover:text-[#DDD0C8]">
-                    Campus Ambassadors
-                  </Link>
-                </li>
+                        <Link to="/campus-ambassadors" className="block px-4 py-2 hover:text-[#DDD0C8]">
+                          Campus Ambassadors
+                        </Link>
+                      </li>
                       <li>
                         <Link to="/teams" onClick={closeMenu} className="block px-4 py-2 hover:text-[#DDD0C8]">
                           Our Team
