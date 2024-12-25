@@ -18,7 +18,7 @@ const ambassadors = [
   { name: "Galibul islam", institution: "University of Asia Pacific" },
   { name: "Mst.Farhana Akhter", institution: "Noakhali Science and technology University" },
   { name: "Md Shahnewaz", institution: "Comilla University" },
-  { name: "Md. Salchin Sattar Ontor", institution: "Jatiya Kabi Kazi Nazrul Islam University" },
+  { name: "Md. Salehin Sattar Ontor", institution: "Jatiya Kabi Kazi Nazrul Islam University" },
   { name: "Dewan Zannatul Nayma", institution: "Bangladesh Islami University" },
   { name: "Faiyaz Hasan", institution: "American International University Bangladesh" },
   { name: "Shaikh Istiaq Abbasy", institution: "East West University" },
