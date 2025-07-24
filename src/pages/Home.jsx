@@ -87,19 +87,7 @@ const Home = () => {
         </motion.div>
       </motion.div>
 
-      {/* Full-width Image */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.5, delay: 1.4 }}
-        className="my-12 flex flex-row justify-center items-center"
-      >
-        <img
-          src={home} // Replace with actual image URL
-          alt="Legal Empowerment Bangladesh"
-          className="lg-[40vw] md:w-[50vw] sm:w-[80vw] h-80 object-fill rounded-lg shadow-lg"
-        />
-      </motion.div>
+
 
       {/* Additional Information Section */}
       <motion.div
