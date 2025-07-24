@@ -124,11 +124,7 @@ export default function Header() {
                 Members
               </button>
               <ul className="absolute left-0 bg-[#373435] hidden group-hover:block text-white rounded-md shadow-md space-y-1 z-50">
-                <li>
-                  <Link to="/advisor" className="block px-4 py-2 hover:text-[#DDD0C8]">
-                    Advisor
-                  </Link>
-                </li>
+               
                 <li>
                   <Link to="/cofounder" className="block px-4 py-2 hover:text-[#DDD0C8]">
                     Co-Founders
@@ -277,11 +273,7 @@ export default function Header() {
                   </button>
                   {membersOpen && (
                     <ul className="bg-[#5A5859] text-white rounded-md shadow-md mt-2 space-y-1 z-50">
-                      <li>
-                        <Link to="/advisor" onClick={closeMenu} className="block px-4 py-2 hover:text-[#DDD0C8]">
-                          Advisors
-                        </Link>
-                      </li>
+                      
                       <li>
                         <Link to="/cofounder" onClick={closeMenu} className="block px-4 py-2 hover:text-[#DDD0C8]">
                           Co-Founders
