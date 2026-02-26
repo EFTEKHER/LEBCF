@@ -90,10 +90,11 @@ export default function Journal() {
             <h2 className="text-xl font-bold mb-2">Submission Email:</h2>
             <p className="mb-4">
              <span className='font-semibold'>editorialboard.leb@gmail.com</span><br />
+
               (Please submit manuscripts via email with a separate short author biography)
             </p>
 
-            <p className="mb-4">
+            <p className="mb-3">
                <a
                    href='https://drive.google.com/file/d/1WqSOtlAuxps3cqSoIF9jEkI01MdA47ph/view?usp=sharing'
                     target="_blank"
