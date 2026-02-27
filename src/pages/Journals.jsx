@@ -84,14 +84,14 @@ export default function Journal() {
 
             <h2 className="text-xl font-bold mb-2">Copyright</h2>
             <p className="mb-4">
-              Authors shall retain copyright of their work. Upon publication, authors grant the Journal a nonexclusive license to publish and archive the manuscript in print and electronic databases.
+              Authors shall retain copyright of their work. Upon publication, authors grant the Journal a nonexclusive license to publish and archive the manuscript in print and  electronic databases.
             </p>
 
             <h2 className="text-xl font-bold mb-2">Submission Email:</h2>
             <p className="mb-4">
-             <span className='font-semibold'>editorialboard.leb@gmail.com </span><br />
+             <span className='font-semibold'>editorialboard.leb@gmail.com   </span><br />
 
-              (Please submit manuscripts via email with a separate short author biography  )
+              (Please submit manuscripts via email with a separate short author biography   )
             </p>
 
             <p className="mb-4">
