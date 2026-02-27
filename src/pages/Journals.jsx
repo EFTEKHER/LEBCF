@@ -89,19 +89,19 @@ export default function Journal() {
 
             <h2 className="text-xl font-bold mb-2">Submission Email:</h2>
             <p className="mb-4">
-             <span className='font-semibold'>editorialboard.leb@gmail.com</span><br />
+             <span className='font-semibold'>editorialboard.leb@gmail.com </span><br />
 
-              (Please submit manuscripts via email with a separate short author biography)
+              (Please submit manuscripts via email with a separate short author biography  )
             </p>
 
-            <p className="mb-3">
+            <p className="mb-4">
                <a
                    href='https://drive.google.com/file/d/1WqSOtlAuxps3cqSoIF9jEkI01MdA47ph/view?usp=sharing'
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[#323232] hover:text-[#555555] mt-4 underline block transition-colors duration-200"
+                    className="text-blue-500 hover:text-[#555555] mt-4 underline block transition-colors duration-200"
                   >
-                   🔗 For detailed submission guidelines, please visit
+                   🔗 For detailed submission guidelines, please visit   
                   </a>
             </p>
 
